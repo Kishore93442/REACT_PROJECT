@@ -1,0 +1,240 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.nav {
+    color: #112344;
+}
+
+.nav:hover {
+    color: #112344;
+}
+
+.head {
+    position: sticky;
+    top: 0px;
+    z-index: 999;
+}
+
+@media screen and (min-width: 1024px) {
+    .nav {
+        margin-left: 100px;
+    }
+}
+
+@media screen and (min-width: 991px) {
+    .home {
+        margin-right: 80px;
+    }
+}
+
+@media screen and (min-width: 991px) {
+    .home li {
+        padding-right: 10px;
+    }
+}
+
+.home a:hover {
+    text-decoration: underline solid 1.5px #175cdd;
+    text-underline-offset: 10px;
+
+}
+
+header {
+    box-shadow: 0px 15px 25px #11234411;
+}
+
+/* header is complete */
+
+#sec1 h1 {
+    font-weight: 500;
+    color: #0b2545;
+}
+
+#sec1 p {
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.753);
+}
+
+/* section is complete */
+
+.neu {
+    background-color: #175cdd;
+}
+
+.neu1 {
+    padding: 30px 10px;
+    font-size: larger;
+    color: rgba(0, 0, 0, 0.733);
+}
+
+.neu {
+    padding: 30px 10px;
+    font-size: larger;
+}
+
+@media screen and (min-width :768px) {
+
+    .neu::after {
+        content: "";
+        position: absolute;
+        right: 43%;
+        bottom: -10px;
+        z-index: 1;
+        width: 30px;
+        height: 30px;
+        transform: rotate(45deg);
+        background-color: #175cdd;
+    }
+
+}
+
+.neu1:hover {
+    color: white;
+    background-color: #175cdd;
+    cursor: pointer;
+}
+
+/* section 1 complete */
+
+.lorem {
+    font-size: 19px;
+    opacity: 0.7;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #175cdd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.scale {
+    overflow: hidden;
+    height: 500px !important;
+    border-radius: 20px;
+}
+
+.scale img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.8s ease;
+}
+
+.scale:hover img {
+    scale: 1.05;
+}
+
+.trans {
+    transition: 0.8s;
+}
+
+.trans:hover {
+    transform: translateY(-3px);
+    background-color: rgba(173, 216, 230, 0.233);
+}
+
+.shadow {
+    box-shadow: 0px 10px 30px #1123441f !important;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+/* section 2 complete */
+
+.treat {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.sec3 h4 {
+    font-weight: 400;
+}
+
+.sec3,
+.sec3 img,
+.sec3 i {
+    transition: 0.5s ease-in-out !important;
+}
+
+.sec3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 10px 30px #1123441f;
+}
+
+.sec3:hover img {
+    scale: 1.05;
+}
+
+.sec3:hover a {
+    color: #175cdd !important;
+}
+
+.sec3:hover .morei {
+    color: #175cdd;
+    transform: translateX(5px);
+}
+
+.sec3:hover .icon {
+    color: white;
+    background: #175cdd;
+    padding: 12px;
+}
+
+.icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0, 102, 255, 0.137);
+    padding: 12px;
+    border-radius: 15px;
+    color: #175cdd;
+    font-size: 25px;
+}
+
+/* section 3 complete */
+
+footer {
+    background-color: #fff;
+    font-size: 15px;
+    color: #6c757d;
+}
+
+footer a {
+    color: #6c757d;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #175cdd;
+}
+
+.foot li {
+    margin-bottom: 10px !important;
+    transition: 0.8s;
+}
+
+.foot li:hover {
+    transform: translateX(5px);
+}
+
+.footerh {
+    font-weight: 400;
+    color: #112344;
+}
+
+@media screen and (min-width: 768px) {
+    footer {
+        padding-top: 100px;
+    }
+}
+
+/* completed department section */
